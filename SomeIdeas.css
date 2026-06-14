@@ -1,0 +1,7 @@
+body{
+      background:linear-gradient(rgba(115, 212, 237, 0.838),rgb(0, 0, 0))
+}
+p{
+    box-shadow: 2px 3px 5px aqua;
+    color: blueviolet;
+}

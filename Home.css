@@ -1,0 +1,19 @@
+body{
+    background-color:rgb(128, 128, 128, 0.396);
+    
+}
+h1{
+    color: azure;
+}
+#menubar{
+    display:flex;
+    gap:400px;
+}
+img{
+    padding: 20px;
+}
+#alot{
+    background-color: #0075BC;
+    padding: 100px;
+    color: white;
+}

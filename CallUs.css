@@ -1,0 +1,12 @@
+body{
+      background:linear-gradient(90deg,#ff512f,yellow);
+}
+h1{
+    background:linear-gradient(90deg,yellow,black);
+}
+#pizza1{
+    float: right;
+}
+#pizza2{
+    float: left;
+}

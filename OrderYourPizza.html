@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <link rel="stylesheet" href="OrderYourPizza.js">
+     <link rel="stylesheet" href="OrderYourPizza.css">
+     <script src="OrderYourPizza.js"></script>
+     </head>
+     <body>
+       <center>
+        <table>
+          <tr>
+            <th>
+                pizza size
+            </th>
+             <th>
+                pizza cost
+            </th>
+          </tr>
+           <tr>
+           <td>
+                 xl pizza
+           </td>
+          <td>
+              30$
+           </td>
+           </tr>
+           <tr>
+            <td>
+                   l pizza
+                </td>
+                <td>
+                   20$
+            </td>
+           </tr>
+           <tr>
+            <td>
+                   m pizza
+            </td>
+            <td>
+                   10$
+            </td>
+           </tr>
+           <tr>
+            <td>
+                   s pizza
+            </td>
+            <td>
+                   5$
+            </td>
+           </tr>
+        </table>
+        <p>what pizza place do you want your pizza from</p>
+        <input id="pizzaplace"type="text">
+          <p>your address</p>
+        <input id="address"type="text">
+        <p>How many xl pizzas are you ordering</p>
+        <input type="number"id="xl">
+        <p>how many l pizzas are you ordering</p>
+        <input type="number"id="l">
+        <p>how man m pizza are you ordering</p>
+        <input type="number"id="m">
+        <p>how many s pizzas are you ordering</p>
+        <input id="s"type="number">
+        <button onclick="calculateTotal()">order</button>
+        <h3 id="order"></h3>
+        <p id="final"></p>
+        </center>
+
+    
+     </body>
+</html>
